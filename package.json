@@ -1,0 +1,26 @@
+{
+  "name": "geleti-construct",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Xavier2965/geleti-construct#readme",
+  "bugs": {
+    "url": "https://github.com/Xavier2965/geleti-construct/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Xavier2965/geleti-construct.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tailwind": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17",
+    "flowbite": "^4.0.0",
+    "tailwindcss": "^4.1.17"
+  }
+}

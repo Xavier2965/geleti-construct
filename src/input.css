@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "flowbite/src/themes/default";
+
+@plugin "flowbite/plugin";
+
+@source "../node_modules/flowbite";
+
+
+@theme {
+  --color-geleti-white: #ECEFF1;
+  --color-geleti-black: #3A3A3A;
+  --color-geleti-bluedark: #0E2230;
+  --color-geleti-blueprimary: #166CA1;
+  --color-geleti-bluesecondary: #168CA1;
+  --color-geleti-cyan: #A6F2FF;
+
+  --font-bebas: 'Bebas Neue', sans-serif;
+  --font-source3: 'Source Sans 3', sans-serif;
+}
